@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | WebAlchemy Studio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Liquid Cursor -->
+  <div class="cursor-glow" id="cursor"></div>
+  <div class="cursor-trail" id="trail"></div>
+
+  <!-- Background Effects -->
+  <div class="nebula-bg">
+    <div class="nebula orb-1"></div>
+    <div class="nebula orb-2"></div>
+    <div class="nebula orb-3"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="main-nav" id="mainNav">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="text-gradient">QwellIT</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="projects.html" class="nav-link active">Projects</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Floating Navigation Pill -->
+  <nav class="floating-nav" id="floatingNav">
+    <div class="nav-pill">
+      <a href="index.html" class="pill-link">Home</a>
+      <a href="projects.html" class="pill-link active">Projects</a>
+      <a href="contact.html" class="pill-link">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" class="mobile-link">Home</a>
+    <a href="projects.html" class="mobile-link active">Projects</a>
+    <a href="contact.html" class="mobile-link">Contact</a>
+  </div>
+
+  <main>
+    <!-- Projects Hero -->
+    <section class="page-hero">
+      <div class="hero-content">
+        <p class="page-label">Our Portfolio</p>
+        <h1 class="page-title">
+          SELECTED
+          <span class="text-gradient block">WORKS</span>
+        </h1>
+        <p class="page-subtitle">
+          A curated collection of our finest digital experiences. Each project represents our commitment to excellence and innovation.
+        </p>
+      </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="fintech">Fintech</button>
+        <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+        <button class="filter-btn" data-filter="creative">Creative</button>
+        <button class="filter-btn" data-filter="saas">SaaS</button>
+        <button class="filter-btn" data-filter="realestate">Real Estate</button>
+      </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="projects-full">
+      <div class="projects-grid-full">
+        <!-- Project 1 -->
+        <div class="project-card-large" data-category="fintech">
+          <div class="project-image-large">
+            <img src="project-1.jpg" alt="Aura Finance" loading="lazy">
+            <div class="project-overlay-large"></div>
+            <div class="project-view-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+              </svg>
+            </div>
+          </div>
+          <div class="project-details">
+            <span class="project-cat">Fintech Dashboard</span>
+            <h3 class="project-name">AURA FINANCE</h3>
+            <p class="project-desc">A comprehensive financial analytics platform featuring real-time data visualization, portfolio management, and AI-powered insights for institutional investors.</p>
+            <div class="project-tags">
+              <span class="tag">React</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">D3.js</span>
+              <span class="tag">Node.js</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card-large" data-category="ecommerce">
+          <div class="project-image-large">
+            <img src="project-2.jpg" alt="Zenith Sports" loading="lazy">
+            <div class="project-overlay-large"></div>
+            <div class="project-view-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+              </svg>
+            </div>
+          </div>
+          <div class="project-details">
+            <span class="project-cat">E-commerce Platform</span>
+            <h3 class="project-name">ZENITH SPORTS</h3>
+            <p class="project-desc">High-performance athletic wear e-commerce experience with immersive product showcases, AR try-on features, and seamless checkout flow.</p>
+            <div class="project-tags">
+              <span class="tag">Next.js</span>
+              <span class="tag">Shopify</span>
+              <span class="tag">Three.js</span>
+              <span class="tag">Tailwind</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card-large" data-category="creative">
+          <div class="project-image-large">
+            <img src="project-3.jpg" alt="Digital Frontiers" loading="lazy">
+            <div class="project-overlay-large"></div>
+            <div class="project-view-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+              </svg>
+            </div>
+          </div>
+          <div class="project-details">
+            <span class="project-cat">Creative Agency</span>
+            <h3 class="project-name">DIGITAL FRONTIERS</h3>
+            <p class="project-desc">An award-winning portfolio website for a creative agency, featuring bold typography, immersive scroll experiences, and dynamic project showcases.</p>
+            <div class="project-tags">
+              <span class="tag">GSAP</span>
+              <span class="tag">WebGL</span>
+              <span class="tag">React</span>
+              <span class="tag">Framer Motion</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card-large" data-category="saas">
+          <div class="project-image-large">
+            <img src="project-4.jpg" alt="Nexus Analytics" loading="lazy">
+            <div class="project-overlay-large"></div>
+            <div class="project-view-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+              </svg>
+            </div>
+          </div>
+          <div class="project-details">
+            <span class="project-cat">SaaS Platform</span>
+            <h3 class="project-name">NEXUS ANALYTICS</h3>
+            <p class="project-desc">Business intelligence dashboard with customizable widgets, automated reporting, and predictive analytics for enterprise clients.</p>
+            <div class="project-tags">
+              <span class="tag">Vue.js</span>
+              <span class="tag">Python</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">AWS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="project-card-large" data-category="realestate">
+          <div class="project-image-large">
+            <img src="project-5.jpg" alt="Luxury Estates" loading="lazy">
+            <div class="project-overlay-large"></div>
+            <div class="project-view-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+              </svg>
+            </div>
+          </div>
+          <div class="project-details">
+            <span class="project-cat">Real Estate</span>
+            <h3 class="project-name">LUXURY ESTATES</h3>
+            <p class="project-desc">Premium property listing platform with virtual tours, 3D floor plans, and white-glove concierge service integration.</p>
+            <div class="project-tags">
+              <span class="tag">React</span>
+              <span class="tag">Mapbox</span>
+              <span class="tag">Three.js</span>
+              <span class="tag">Stripe</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section">
+      <div class="process-container">
+        <div class="process-header">
+          <p class="section-label">Our Process</p>
+          <h2 class="section-title">How We Work</h2>
+          <p class="process-subtitle">A proven methodology that ensures every project delivers exceptional results.</p>
+        </div>
+        <div class="process-steps">
+          <div class="process-step">
+            <span class="step-number">01</span>
+            <div class="step-content">
+              <h3 class="step-title">Discovery</h3>
+              <p class="step-desc">We dive deep into your brand, goals, and target audience.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <span class="step-number">02</span>
+            <div class="step-content">
+              <h3 class="step-title">Strategy</h3>
+              <p class="step-desc">We craft a roadmap that aligns with your business objectives.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <span class="step-number">03</span>
+            <div class="step-content">
+              <h3 class="step-title">Design</h3>
+              <p class="step-desc">We create stunning visuals that capture your brand essence.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <span class="step-number">04</span>
+            <div class="step-content">
+              <h3 class="step-title">Develop</h3>
+              <p class="step-desc">We build with cutting-edge tech for optimal performance.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <span class="step-number">05</span>
+            <div class="step-content">
+              <h3 class="step-title">Launch</h3>
+              <p class="step-desc">We deploy, monitor, and optimize for maximum impact.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+      <div class="testimonials-container">
+        <p class="section-label text-center">Client Stories</p>
+        <div class="testimonial-slider" id="testimonialSlider">
+          <div class="testimonial-slide active">
+            <blockquote class="testimonial-quote">
+              "WebAlchemy transformed our digital presence completely. The attention to detail and creative vision exceeded all expectations."
+            </blockquote>
+            <div class="testimonial-author">
+              <p class="author-name">Sarah Chen</p>
+              <p class="author-role">CEO, Aura Finance</p>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <blockquote class="testimonial-quote">
+              "Working with this team was an absolute pleasure. They understood our vision and brought it to life in ways we couldn't imagine."
+            </blockquote>
+            <div class="testimonial-author">
+              <p class="author-name">Marcus Johnson</p>
+              <p class="author-role">Founder, Zenith Sports</p>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <blockquote class="testimonial-quote">
+              "The level of craftsmanship and technical expertise is unmatched. Our conversion rates increased by 340% after launch."
+            </blockquote>
+            <div class="testimonial-author">
+              <p class="author-name">Elena Rodriguez</p>
+              <p class="author-role">CMO, Nexus Analytics</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-nav">
+          <button class="nav-btn prev" id="prevTestimonial">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="15 18 9 12 15 6"/>
+            </svg>
+          </button>
+          <div class="testimonial-dots" id="testimonialDots">
+            <button class="dot active"></button>
+            <button class="dot"></button>
+            <button class="dot"></button>
+          </div>
+          <button class="nav-btn next" id="nextTestimonial">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="9 18 15 12 9 6"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+      <div class="cta-content">
+        <h2 class="cta-title">Have a Project in Mind?</h2>
+        <p class="cta-text">Let's discuss how we can bring your vision to life.</p>
+        <a href="contact.html" class="btn btn-primary magnetic">
+          Get in Touch
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/>
+          </svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <a href="index.html" class="footer-logo">
+        <span class="text-gradient">QwellIT</span>
+      </a>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p class="footer-copy">© 2026 QwellIT Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

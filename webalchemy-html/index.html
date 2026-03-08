@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QwellIT | Digital Alchemy</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+ 
+  <div class="cursor-glow" id="cursor"></div>
+  <div class="cursor-trail" id="trail"></div>
+
+  <div class="nebula-bg">
+    <div class="nebula orb-1"></div>
+    <div class="nebula orb-2"></div>
+    <div class="nebula orb-3"></div>
+  </div>
+
+  <nav class="main-nav" id="mainNav">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="text-gradient">QwellIT</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  
+  <nav class="floating-nav" id="floatingNav">
+    <div class="nav-pill">
+      <a href="index.html" class="pill-link active">Home</a>
+      <a href="projects.html" class="pill-link">Projects</a>
+      <a href="contact.html" class="pill-link">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" class="mobile-link active">Home</a>
+    <a href="projects.html" class="mobile-link">Projects</a>
+    <a href="contact.html" class="mobile-link">Contact</a>
+  </div>
+
+  <!-- Main Content -->
+  <main>
+    
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          <span class="title-line" data-animate>DIGITAL</span>
+          <span class="title-line text-gradient" data-animate>ALCHEMY</span>
+        </h1>
+        <p class="hero-subtitle" data-animate>
+          We Put the Qwell(do it) in IT  as we craft liquid experiences for the web. Transforming ideas into immersive digital realities.
+        </p>
+        <div class="hero-cta" data-animate>
+          <a href="projects.html" class="btn btn-primary magnetic">
+            Explore Work
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <a href="contact.html" class="btn btn-outline magnetic">
+            Start Your Project
+          </a>
+        </div>
+      </div>
+
+      
+      <div class="float-orb orb-a"></div>
+      <div class="float-orb orb-b"></div>
+      <div class="pulse-dot dot-a"></div>
+      <div class="pulse-dot dot-b"></div>
+    </section>
+
+    
+    <section class="manifesto" id="manifesto">
+      <div class="morph-card" id="morphCard">
+        <div class="card-content">
+          <h2 class="section-title">Our Manifesto</h2>
+          <p class="manifesto-text">
+            We don't just build websites. We engineer experiences. Based in the future, working globally. 
+            Every pixel is intentional, every animation purposeful. We believe in the power of design to transform businesses.
+          </p>
+          <div class="stats-grid">
+            <div class="stat-item">
+              <span class="stat-value text-gradient">1+</span>
+              <span class="stat-label">Projects Delivered</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value text-gradient">0</span>
+              <span class="stat-label">Industry Awards</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value text-gradient">99%</span>
+              <span class="stat-label">Client Satisfaction</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value text-gradient">∞</span>
+              <span class="stat-label">Cups of Coffee</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="services">
+      <div class="services-header">
+        <p class="section-label">What We Do</p>
+      </div>
+      <div class="services-list">
+        <div class="service-item" data-service>
+          <div class="service-main">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 3l1.912 5.813a2 2 0 001.272 1.272L21 12l-5.813 1.912a2 2 0 00-1.272 1.272L12 21l-1.912-5.813a2 2 0 00-1.272-1.272L3 12l5.813-1.912a2 2 0 001.272-1.272L12 3z"/>
+            </svg>
+            <h3 class="service-title">STRATEGY</h3>
+          </div>
+          <p class="service-desc">Brand positioning & digital roadmaps</p>
+          <svg class="service-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+          </svg>
+        </div>
+
+        <div class="service-item" data-service>
+          <div class="service-main">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+              <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+              <path d="M2 2l7.586 7.586"/>
+              <circle cx="11" cy="11" r="2"/>
+            </svg>
+            <h3 class="service-title">DESIGN</h3>
+          </div>
+          <p class="service-desc">UI/UX that captivates & converts</p>
+          <svg class="service-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+          </svg>
+        </div>
+
+        <div class="service-item" data-service>
+          <div class="service-main">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="16 18 22 12 16 6"/>
+              <polyline points="8 6 2 12 8 18"/>
+            </svg>
+            <h3 class="service-title">DEVELOPMENT</h3>
+          </div>
+          <p class="service-desc">Clean code, powerful performance</p>
+          <svg class="service-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+          </svg>
+        </div>
+
+        <div class="service-item" data-service>
+          <div class="service-main">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+            </svg>
+            <h3 class="service-title">MOTION</h3>
+          </div>
+          <p class="service-desc">Animations that tell stories</p>
+          <svg class="service-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="featured-projects">
+      <div class="section-header">
+        <h2 class="section-title">Featured Work</h2>
+        <a href="projects.html" class="view-all">
+          View All Projects
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+      <div class="projects-grid">
+        <a href="projects.html" class="project-card">
+          <div class="project-image">
+            <img src="project-1.jpg" alt="Aura Finance" loading="lazy">
+            <div class="project-overlay"></div>
+            <div class="project-hover-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+              </svg>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">Fintech Dashboard</span>
+            <h3 class="project-title">AURA FINANCE</h3>
+          </div>
+        </a>
+
+        <a href="projects.html" class="project-card">
+          <div class="project-image">
+            <img src="project-2.jpg" alt="Zenith Sports" loading="lazy">
+            <div class="project-overlay"></div>
+            <div class="project-hover-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+              </svg>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">E-commerce Platform</span>
+            <h3 class="project-title">ZENITH SPORTS</h3>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+      <div class="cta-content">
+        <svg class="cta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10"/>
+          <line x1="2" y1="12" x2="22" y2="12"/>
+          <path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/>
+        </svg>
+        <h2 class="cta-title">Ready to Transform Your Digital Presence?</h2>
+        <p class="cta-text">Let's create something extraordinary together. Your vision, our expertise.</p>
+        <a href="contact.html" class="btn btn-gradient magnetic">
+          Start Your Project
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <a href="index.html" class="footer-logo">
+        <span class="text-gradient">QwellIT</span>
+      </a>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p class="footer-copy">© 2026 QwellIT Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
